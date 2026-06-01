@@ -1,0 +1,11 @@
+Model Information:
+* title:	EMP PRK 28 C
+* source:	https://sketchfab.com/3d-models/emp-prk-28-c-adcba55e4f334c19862c22aeb7d3649f
+* author:	Cyformstudio (https://sketchfab.com/Cyformstudio)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "EMP PRK 28 C" (https://sketchfab.com/3d-models/emp-prk-28-c-adcba55e4f334c19862c22aeb7d3649f) by Cyformstudio (https://sketchfab.com/Cyformstudio) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
